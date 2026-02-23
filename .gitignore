@@ -69,6 +69,10 @@ ScaffoldingReadMe.txt
 # StyleCop
 StyleCopReport.xml
 
+# 测试文件
+*.txt
+*.huf
+
 # Files built by Visual Studio
 *_i.c
 *_p.c
